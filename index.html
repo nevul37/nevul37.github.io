@@ -140,6 +140,13 @@
             <ul class="news" id="news-list">
                 <li>
                     <time class="news__date" datetime="2026-11">Nov 2026</time>
+                    <span>
+                        The <a href="https://arxiv.org/abs/2611.33486" target="_blank" rel="noreferrer">DeepBinary paper</a>
+                        is out on arXiv.
+                    </span>
+                </li>
+                <li>
+                    <time class="news__date" datetime="2026-11">Nov 2026</time>
                     <span>18 CVEs credited in Microsoft's November Patch Tuesday.</span>
                 </li>
                 <li>
@@ -189,6 +196,38 @@
         <section class="section" id="publications">
             <h2>Publications</h2>
             <ol class="pubs">
+                <li>
+                    <div class="pub__title">Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries</div>
+                    <div class="pub__authors">
+                        <strong>Jongseong Kim</strong>,
+                        Hwiwon Lee,
+                        Dongjun Kim, and
+                        Lingming Zhang
+                    </div>
+                    <div class="pub__venue">arXiv preprint arXiv:2611.33486, 2026</div>
+                    <p class="pub__summary">
+                        DeepBinary: agents search 12 Windows kernel binaries for new bugs with a disassembler and kernel
+                        debugger, and each report is replayed on a fresh VM to check that it crashes.
+                    </p>
+                    <div class="pub__foot">
+                        <span class="tag">146 previously unknown vulnerabilities</span>
+                        <span class="pub__links">
+                            <a href="https://arxiv.org/abs/2611.33486" target="_blank" rel="noreferrer">arXiv</a>
+                            <a href="https://arxiv.org/pdf/2611.33486" target="_blank" rel="noreferrer">PDF</a>
+                            <a href="https://deepbinary.so/" target="_blank" rel="noreferrer">Project</a>
+                            <button class="pub__bib-toggle" type="button" aria-expanded="false" aria-controls="bib-deepbinary">BibTeX</button>
+                        </span>
+                    </div>
+                    <div class="bib" id="bib-deepbinary" hidden>
+                        <pre>@article{kim2026benchmarking,
+  title   = {Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries},
+  author  = {Kim, Jongseong and Lee, Hwiwon and Kim, Dongjun and Zhang, Lingming},
+  journal = {arXiv preprint arXiv:2611.33486},
+  year    = {2026}
+}</pre>
+                        <button class="bib__copy" type="button">Copy</button>
+                    </div>
+                </li>
                 <li>
                     <div class="pub__title">CyberDual: AI Attackers versus AI Code Reviewers in Real Software Maintenance</div>
                     <div class="pub__authors">
