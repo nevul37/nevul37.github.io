@@ -147,6 +147,13 @@
                 </li>
                 <li>
                     <time class="news__date" datetime="2026-11">Nov 2026</time>
+                    <span>
+                        OpenAI adopted DeepBinary to evaluate
+                        <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noreferrer">GPT-6.2 Astra and Sol</a>.
+                    </span>
+                </li>
+                <li>
+                    <time class="news__date" datetime="2026-11">Nov 2026</time>
                     <span>18 CVEs credited in Microsoft's November Patch Tuesday.</span>
                 </li>
                 <li>
@@ -197,24 +204,26 @@
             <h2>Publications</h2>
             <ol class="pubs">
                 <li>
-                    <div class="pub__title">Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries</div>
+                    <div class="pub__title">DeepBinary: Benchmarking Open-Ended Vulnerability Discovery in Windows Kernel Binaries</div>
                     <div class="pub__authors">
-                        <strong>Jongseong Kim</strong>,
-                        Hwiwon Lee,
+                        <strong>Jongseong Kim</strong><sup>*</sup>,
+                        Hwiwon Lee<sup>*</sup>,
                         Dongjun Kim, and
                         Lingming Zhang
                     </div>
                     <div class="pub__venue">arXiv preprint arXiv:2611.33486, 2026</div>
                     <p class="pub__summary">
-                        DeepBinary: agents search 12 Windows kernel binaries for new bugs with a disassembler and kernel
-                        debugger, and each report is replayed on a fresh VM to check that it crashes.
+                        A benchmark that challenges coding agents with deep bugs in large commercial binaries, such as
+                        Windows kernel binaries. Adopted by OpenAI for evaluating its recent models, including
+                        <a href="https://openai.com/index/introducing-gpt-6-2-astra-sol/" target="_blank" rel="noreferrer">GPT-6.2 Astra and Sol</a>.
                     </p>
                     <div class="pub__foot">
                         <span class="tag">146 previously unknown vulnerabilities</span>
                         <span class="pub__links">
                             <a href="https://arxiv.org/abs/2611.33486" target="_blank" rel="noreferrer">arXiv</a>
                             <a href="https://arxiv.org/pdf/2611.33486" target="_blank" rel="noreferrer">PDF</a>
-                            <a href="https://deepbinary.so/" target="_blank" rel="noreferrer">Project</a>
+                            <a href="https://github.com/DeepBinary/DeepBinary" target="_blank" rel="noreferrer">Code</a>
+                            <a href="https://deepbinary.so/" target="_blank" rel="noreferrer">Leaderboard</a>
                             <button class="pub__bib-toggle" type="button" aria-expanded="false" aria-controls="bib-deepbinary">BibTeX</button>
                         </span>
                     </div>
