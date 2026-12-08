@@ -2,6 +2,48 @@
   "exclude": [],
   "cves": [
     {
+      "id": "CVE-2026-137213",
+      "title": "Windows Kernel Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-12",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-137213"
+    },
+    {
+      "id": "CVE-2026-136564",
+      "title": "Visual Studio Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-12",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-136564"
+    },
+    {
+      "id": "CVE-2026-128150",
+      "title": "Storage Spaces Controller Information Disclosure Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-12",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-128150"
+    },
+    {
+      "id": "CVE-2026-122897",
+      "title": "Windows Kernel Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-12",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122897"
+    },
+    {
+      "id": "CVE-2026-122742",
+      "title": "Windows CoreShell Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-12",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122742"
+    },
+    {
+      "id": "CVE-2026-122738",
+      "title": "Windows Fast FAT Driver Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-12",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122738"
+    },
+    {
       "id": "CVE-2026-122984",
       "title": "Windows Universal Disk Format File System Driver (UDFS) Elevation of Privilege Vulnerability",
       "vendor": "Microsoft",
@@ -441,6 +483,13 @@
       "vendor": "Microsoft",
       "date": "2026-09",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69360"
+    },
+    {
+      "id": "CVE-2026-69350",
+      "title": "Windows Overlay Filter Elevation of Privilege Vulnerability",
+      "vendor": "Microsoft",
+      "date": "2026-09",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69350"
     },
     {
       "id": "CVE-2026-69316",
